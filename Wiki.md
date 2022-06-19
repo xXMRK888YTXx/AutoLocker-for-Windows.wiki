@@ -7,7 +7,7 @@ If the workstation is locked (by whom, it does not matter), mouse and keyboard t
 
 # Settings
 The first time you run the program, there will be a configuration file “Settings.ini” in the directory with the program, you can set the following settings in it.
-VERSION
+### VERSION
 Settings with the current version, if this parameter differs from the one specified in the program, resets the program settings.
 ### LOGLEVEL
 Setting responsible for logging level
@@ -50,7 +50,7 @@ Suspends tracking the status of the workstation, mouse movement, keyboard clicks
 
 # Настройки
 При первом запуске в директории с программой будет файл конфигурации “Settings.ini”, в нём можно задать следующие настройки.
-VERSION
+### VERSION
 Настройки с текущей версией, при отличие этого параметра от указанного в программе сбрасывает настройки программы.
 ### LOGLEVEL
 Настройка, отвечающая за уровень логирования
