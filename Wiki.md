@@ -5,7 +5,7 @@ The program works as follows. The program runs two threads, one monitors the sta
 
 If the workstation is locked (by whom, it does not matter), mouse and keyboard tracking will pause, and when unblocked, it will automatically continue.
 
-#Settings
+# Settings
 The first time you run the program, there will be a configuration file “Settings.ini” in the directory with the program, you can set the following settings in it.
 VERSION
 Settings with the current version, if this parameter differs from the one specified in the program, resets the program settings.
