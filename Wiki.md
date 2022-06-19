@@ -27,14 +27,16 @@ The default value is 2 seconds
 The allowed value is from 1 to 30 seconds
 
 ### TASK_PROCESS_ENABLE
-The setting responsible for whether processes will be terminated (a list of these processes are specified in the ### CLOSE_PROCESS setting).
+The setting responsible for whether processes will be terminated (a list of these processes are specified in the CLOSE_PROCESS setting).
 The default value is false
+
 PLEASE NOTE THAT AT THE MOMENT THE PROGRAM DOES NOT DISTINGUISH WHETHER THE LOCK WAS PERFORMED BY THE USER OR BY THE PROGRAM ITSELF, THESE PROCESSES WILL BE TERMINATED IN ANY CASE.
 
 ### CLOSE_PROCESS
 A setting that specifies the programs that will be terminated when the workstation is locked.
 Programs are indicated by indentation with a comma.
 Example: CLOSE_PROCESS= example.exe , example2.exe , ..., example10.exe
+
 Note that programs will terminate only if the TASK_PROCESS_ENABLE setting is true.
 
 # HotKeys
@@ -76,9 +78,10 @@ Suspends tracking the status of the workstation, mouse movement, keyboard clicks
 
 ### CLOSE_PROCESS
 Настройка в которой указываются программы, которые будут завершены при блокировки рабочей станции.
-Программы указываются через отступ с запитой.
+Программы указываются через отступ с запетой.
+
 Пример: CLOSE_PROCESS= example.exe, example2.exe, …, example10.exe
-Учтите что программы будут завершаться только если настройка ### TASK_PROCESS_ENABLE  равна true.
+Учтите что программы будут завершаться только если настройка TASK_PROCESS_ENABLE  равна true.
 
 # Горящие клавиши
 
