@@ -41,7 +41,7 @@ Note that programs will terminate only if the TASK_PROCESS_ENABLE setting is tru
 
 # HotKeys
 
-### Ctrl+Shift+S
+### right swift+i+o
 Suspends tracking the status of the workstation, mouse movement, keyboard clicks. Pressing again resumes accordingly.
 
 ## (Ru)
@@ -85,5 +85,5 @@ Suspends tracking the status of the workstation, mouse movement, keyboard clicks
 
 # Горящие клавиши
 
-### Ctrl+Shift+S
+### Правый swift+i+o
 Приостанавливает отслеживания состояния рабочей станции, движения мыши, нажатия на клавиатуру. Повторное нажатие возобновляет соответственно.
